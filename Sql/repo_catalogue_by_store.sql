@@ -1,0 +1,16 @@
+create table if not exists repo_catalogue_by_store(
+rc_by_store_ops_code bigint not null,
+system_code bigint null,
+repoa_code bigint null,
+x_reference varchar(255) null,
+json_data varchar(255) null,
+repoa_name varchar(255) null,
+workflow_id varchar(255) null,
+remarks varchar(255) null,
+description varchar(255) null,
+availability bigint null,
+is_active char null,
+creation_date varchar(255) null,
+modified_date varchar(255) null,
+entity_state varchar(255) null,
+constraint repo_catalogue_by_store_pk primary key(rc_by_store_ops_code));
